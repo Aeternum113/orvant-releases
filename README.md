@@ -16,7 +16,7 @@
 ## ✦ Overview
 
 ORVANT Market watches auction listings, reads prices on screen, and runs your configured
-purchasing workflow the moment a listing matches your conditions — so you stop refreshing by hand
+purchasing workflow the moment a listing matches your conditions, so you stop refreshing by hand
 and focus on your market strategy.
 
 <p align="center">
@@ -33,7 +33,7 @@ and focus on your market strategy.
 | **Live monitor** | Big price display, price history chart and a colour-coded activity log. |
 | **Presets** | Save, share and import complete setups as a single `.orvpreset` file. |
 | **Emergency stop** | One hotkey stops everything instantly. |
-| **Automatic updates** | Signed, verified updates installed in one click — settings and licence kept. |
+| **Automatic updates** | Signed, verified updates installed in one click. Settings and licence are kept. |
 
 <p align="center">
   <img src="assets/demo.gif" alt="ORVANT in action" width="90%">
@@ -46,7 +46,7 @@ slots**. Fewer members means less competition for the same listings, so distribu
 deliberately small.
 
 Access is granted through an authorized member referral or through our official Discord server.
-Licences are bound to one PC — sharing or redistributing licence keys is prohibited and leads to
+Licences are bound to one PC. Sharing or redistributing licence keys is prohibited and leads to
 revocation.
 
 ## 💎 Membership
@@ -59,19 +59,10 @@ revocation.
 <sub>*Subject to the product's continued availability and compatibility. Membership does not
 guarantee market opportunities or any particular result.</sub>
 
-## 📦 Install
-
-1. Download the latest **`ORVANT-x.y.z.zip`** from **[Releases](../../releases/latest)**.
-2. Unzip it to a normal folder (Desktop or Documents — not Program Files).
-3. Run **`ORVANT.exe`**. If Windows shows *“Windows protected your PC”*, click **More info → Run anyway**.
-4. Paste your licence key and press **Activate**.
-
-**Requirements:** Windows 10 or 11 (64-bit) · internet connection.
-
 ## 🔄 Updates
 
-ORVANT updates itself. When a new version is released, a red **Update available** button appears —
-click it and press **Install now**. Every update is signed and verified before it is installed.
+ORVANT updates itself. When a new version is released, a red **Update available** button appears.
+Click it and press **Install now**. Every update is signed and verified before it is installed.
 
 ## 💬 Support
 
