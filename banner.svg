@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b0d"/><stop offset="1" stop-color="#151519"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.22" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#e11d2e" stop-opacity="0.22"/><stop offset="1" stop-color="#e11d2e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="red" x1="20" y1="80" x2="80" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9f1220"/><stop offset="0.55" stop-color="#e11d2e"/><stop offset="1" stop-color="#ff3b4b"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#grid)"/>
+  <rect width="1280" height="400" fill="url(#glow)"/>
+  <polyline points="700,330 790,300 860,315 950,250 1020,268 1110,190 1180,205 1280,120" fill="none" stroke="#e11d2e" stroke-opacity="0.35" stroke-width="3"/>
+  <g transform="translate(150,90) scale(2.2)">
+    <circle cx="50" cy="50" r="31" fill="none" stroke="url(#red)" stroke-width="10.5"/>
+    <polyline points="31,61 43,49 52,57 70.5,38.5" fill="none" stroke="#0b0b0d" stroke-width="13.5" stroke-linejoin="miter"/>
+    <polygon points="80,29 80,48 61,29" fill="#0b0b0d" stroke="#0b0b0d" stroke-width="6" stroke-linejoin="miter"/>
+    <polyline points="31,61 43,49 52,57 70.5,38.5" fill="none" stroke="#f4f4f5" stroke-width="7.5" stroke-linejoin="miter"/>
+    <polygon points="80,29 80,48 61,29" fill="#f4f4f5"/>
+  </g>
+  <text x="440" y="215" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="10" fill="#f4f4f5">ORVANT</text>
+  <text x="446" y="265" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="14" fill="#e11d2e">MARKET</text>
+</svg>
