@@ -1,87 +1,86 @@
-# ORVANT MARKET
-### Exclusive Software Distribution
+<p align="center">
+  <img src="assets/banner.png" alt="ORVANT Market" width="100%">
+</p>
 
-Welcome to the official ORVANT Market release repository.
+<p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/Aeternum113/orvant-releases?style=for-the-badge&color=e11d2e&labelColor=111114&label=LATEST" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/PLATFORM-WINDOWS%2010%20%7C%2011-e11d2e?style=for-the-badge&labelColor=111114" alt="Windows 10 | 11">
+  <img src="https://img.shields.io/badge/ACCESS-INVITE%20ONLY-e11d2e?style=for-the-badge&labelColor=111114" alt="Invite only">
+  <a href="https://discord.com/invite/x2B9qrMxN7"><img src="https://img.shields.io/badge/DISCORD-JOIN-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=111114" alt="Discord"></a>
+</p>
 
-This repository serves as the official distribution channel for software updates, release announcements, and version information.
+<p align="center">Private distribution · Licensed access · Automatic updates</p>
+
+---
+
+## ✦ Overview
+
+ORVANT Market watches auction listings, reads prices on screen, and runs your configured
+purchasing workflow the moment a listing matches your conditions — so you stop refreshing by hand
+and focus on your market strategy.
+
+<p align="center">
+  <img src="assets/screenshot-dashboard.png" alt="ORVANT dashboard" width="90%">
+</p>
+
+## ⚡ Features
+
+| | |
+|---|---|
+| **Price recognition** | Reads listing prices directly from the screen with trained digit recognition. |
+| **Your rules** | Minimum / maximum price, purchase limits, confirmation clicks and run-time limits. |
+| **Fast cycle** | Refresh → read → decide → buy, tuned for low latency and low CPU use. |
+| **Live monitor** | Big price display, price history chart and a colour-coded activity log. |
+| **Presets** | Save, share and import complete setups as a single `.orvpreset` file. |
+| **Emergency stop** | One hotkey stops everything instantly. |
+| **Automatic updates** | Signed, verified updates installed in one click — settings and licence kept. |
+
+<p align="center">
+  <img src="assets/demo.gif" alt="ORVANT in action" width="90%">
+</p>
 
 ## 🔒 Access Policy
 
-ORVANT Market is a private, invitation-only product. Access is restricted to approved members.
+ORVANT Market is a **private, invitation-only** product with a **limited number of membership
+slots**. Fewer members means less competition for the same listings, so distribution is kept
+deliberately small.
 
-We do not offer public downloads or open registrations. Access is granted through an authorized member referral or by contacting our team through the official Discord server.
+Access is granted through an authorized member referral or through our official Discord server.
+Licences are bound to one PC — sharing or redistributing licence keys is prohibited and leads to
+revocation.
 
-Unauthorized redistribution or sharing of licensed access credentials is prohibited.
+## 💎 Membership
 
-## ⚡ Why ORVANT Exists
+| Plan | What you get |
+|---|---|
+| **Monthly** | Full access and all updates while active. |
+| **Lifetime** | Full access and all updates for the lifetime of the licence, with no recurring fee.* |
 
-### A competitive advantage in the Delta Force auction market.
+<sub>*Subject to the product's continued availability and compatibility. Membership does not
+guarantee market opportunities or any particular result.</sub>
 
-ORVANT Market is an auction-market automation tool developed for Delta Force players who understand the value of market timing and profitable opportunities.
+## 📦 Install
 
-It is designed to monitor auction listings, identify prices that meet user-defined conditions, and automate the configured purchasing workflow. This includes opportunities involving Alloy listings, including listings associated with account-sharing activity used in RMT transactions.
+1. Download the latest **`ORVANT-x.y.z.zip`** from **[Releases](../../releases/latest)**.
+2. Unzip it to a normal folder (Desktop or Documents — not Program Files).
+3. Run **`ORVANT.exe`**. If Windows shows *“Windows protected your PC”*, click **More info → Run anyway**.
+4. Paste your licence key and press **Activate**.
 
-Instead of repeatedly monitoring listings manually, members can use ORVANT to automate the repetitive scanning and purchasing process.
+**Requirements:** Windows 10 or 11 (64-bit) · internet connection.
 
-## 🔒 Why Is ORVANT Exclusive?
+## 🔄 Updates
 
-**Because more users can mean more competition.**
+ORVANT updates itself. When a new version is released, a red **Update available** button appears —
+click it and press **Install now**. Every update is signed and verified before it is installed.
 
-ORVANT operates in a competitive auction environment where multiple users may target the same listings. Distributing the software without limits could increase competition between members, reduce the opportunities available to each user, and weaken the advantage of having access to the tool.
+## 💬 Support
 
-For that reason, ORVANT uses a **limited-slot membership model**. Distribution is intentionally restricted to maintain a controlled user base and preserve the product's competitive value.
+<p>
+  <a href="https://discord.com/invite/x2B9qrMxN7"><img src="https://img.shields.io/badge/Open%20a%20ticket%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord support"></a>
+</p>
 
-Membership slots are limited and access is granted only to approved users. Slot availability is not a guarantee of market opportunities or profits.
-
-## 💎 Why Consider ORVANT?
-
-### 01 — An alternative to third-party Alloy purchases
-
-Buying Alloy through third-party marketplaces such as G2G can become a recurring expense. ORVANT offers another approach: identify qualifying in-game auction listings and pursue purchases through the game's market rather than relying exclusively on external sellers.
-
-### 02 — Potential long-term savings
-
-By taking advantage of suitable in-game listings, members may be able to reduce how often they need to purchase Alloy externally. Actual savings depend on listing availability, prices, competition, and the user's available in-game currency.
-
-### 03 — Lifetime membership option
-
-Lifetime membership removes recurring ORVANT subscription payments for the lifetime of the license, subject to the product's continued availability and compatibility.
-
-It does not guarantee unlimited Alloy, continuous market opportunities, or a particular financial return.
-
-### 04 — Automated market monitoring
-
-Spend less time manually refreshing listings and checking prices. ORVANT automates the repetitive scanning and purchasing workflow according to your configured conditions, allowing you to focus on your market strategy.
+Discord contact: `757936514435907678`
 
 ---
 
-## THE ORVANT ADVANTAGE
-
-**Limited Access. Controlled Distribution. A More Efficient Market Workflow.**
-
-ORVANT is not intended for mass distribution. Membership is deliberately limited, and access is reserved for approved users.
-
-**You're not simply purchasing software. You're gaining access to a limited-distribution market tool.**
-
-*ORVANT MARKET — Exclusivity by Design.*
-
-## 💬 Access & Support
-
-For membership inquiries, invitations, and technical support, contact us through our official channels.
-
-**Discord Contact:** `757936514435907678`
-
-**Official Discord Server:**  
-https://discord.com/invite/x2B9qrMxN7
-
-You may also open a support ticket through our official Discord server.
-
-## 📦 Releases & Updates
-
-Official software updates and release information will be published through this repository.
-
-Check the [Releases](../../releases) page for available versions and update announcements.
-
----
-
-<sub>© ORVANT MARKET. All rights reserved. Private distribution only.</sub>
+<p align="center"><sub>© ORVANT MARKET · All rights reserved · Private distribution only</sub></p>
